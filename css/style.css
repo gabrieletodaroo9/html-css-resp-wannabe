@@ -129,6 +129,8 @@ img {
     SOLUZIONE RESPONSIVE
  ************************************************/
 
+/* 1140 PX */
+
 @media screen and (max-width:1140px) {
 
     .container {
@@ -138,6 +140,8 @@ img {
     }
 }
 
+/* 768 PX */
+
 @media screen and (max-width:768px) {
 
     .container {
@@ -146,9 +150,34 @@ img {
     }
 }
 
+/* 480 PX */
 
-@media screen and (max-width:480px) {}
+@media screen and (max-width:480px) {
 
+    .container {
+        display: flex;
+        flex-direction: column;
 
+        .row {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
 
+        .lessons .col {}
+    }
 
+    .container .row .col {
+        max-width: 480px;
+        width: 100%;
+
+        img {
+            width: 100%;
+            height: fit-content;
+        }
+
+        & * {
+            padding: 1rem 0;
+        }
+    }
+}
