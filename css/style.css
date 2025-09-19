@@ -164,20 +164,13 @@ img {
             align-items: center;
         }
 
-        .lessons .col {}
-    }
-
-    .container .row .col {
-        max-width: 480px;
-        width: 100%;
-
-        img {
-            width: 100%;
-            height: fit-content;
-        }
-
         & * {
             padding: 1rem 0;
         }
     }
+}
+
+.container .row .col {
+    max-width: 480px;
+    width: 100%;
 }
